@@ -71,6 +71,7 @@ CrediLink/
 ├── index.html
 ├── vite.config.js
 └── README.md
+```
 
 ## How to start:
 
